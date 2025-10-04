@@ -1,0 +1,102 @@
+.projects-section {
+  max-width: 900px;
+  margin: 3rem auto 5rem;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+}
+
+.projects-section h1 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 2.5rem;
+  color: #4a00e0;
+}
+
+.projects-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  padding: 2rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 15px 45px rgba(0,0,0,0.15);
+}
+
+.project-card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.project-card p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.tech-list {
+  margin-top: 1rem;
+  font-style: italic;
+  color: #6a4cff;
+}
+
+.project-buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-demo, .btn-repo {
+  padding: 0.7rem 1.6rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  color: #fff;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+  text-align: center;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn-demo {
+  background-color: #4a00e0;
+}
+
+.btn-demo:hover {
+  background-color: #6a33ff;
+}
+
+.btn-repo {
+  background-color: #555;
+}
+
+.btn-repo:hover {
+  background-color: #333;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .project-card h2 {
+    font-size: 1.5rem;
+  }
+
+  .projects-section h1 {
+    font-size: 2.3rem;
+  }
+  
+  .project-buttons {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}

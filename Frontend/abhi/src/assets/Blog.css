@@ -1,0 +1,70 @@
+.blog-section {
+  max-width: 900px;
+  margin: 3rem auto 5rem;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+}
+
+.blog-section h1 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  color: #4a00e0;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.blog-card {
+  background: #222431;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+  color: #fff;
+  position: relative;
+}
+
+.blog-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.blog-title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.blog-summary {
+  color: #ccc;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.blog-date {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #888;
+  text-align: right;
+}
+
+
+
+/* Responsive */
+@media (max-width: 600px) {
+  .blog-section h1 {
+    font-size: 2.4rem;
+  }
+
+  .blog-card {
+    padding: 1.5rem;
+  }
+}

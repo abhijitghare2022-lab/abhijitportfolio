@@ -1,0 +1,107 @@
+.resume-section {
+  max-width: 800px;
+  margin: 4rem auto 6rem;
+  padding: 3rem 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(74, 0, 224, 0.6);
+}
+
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.resume-header h1 {
+  font-size: 3.2rem;
+  color: #7c4dff;
+  margin: 0;
+  font-weight: 900;
+}
+
+.download-btn {
+  background-color: #7c4dff;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  font-weight: 700;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 10px rgba(124, 77, 255, 0.5);
+  font-size: 1rem;
+}
+
+.download-btn:hover {
+  background-color: #b198ff;
+  box-shadow: 0 6px 15px rgba(177, 152, 255, 0.7);
+}
+
+.contact-info {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+  color: #bbb;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #7c4dff;
+  font-weight: 600;
+}
+
+.contact-item a {
+  color: #b19aff;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.contact-item a:hover {
+  color: #e0c3ff;
+  text-decoration: underline;
+}
+
+.divider {
+  color: #555;
+  user-select: none;
+}
+
+h2 {
+  color: #957eff;
+  border-bottom: 2px solid #6a33ff;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+ul {
+  list-style-type: disc;
+  margin-left: 1.6rem;
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+ul li {
+  margin-bottom: 0.6rem;
+}
+
+.objective p,
+.education p,
+.projects p,
+.achievements p {
+  font-size: 1.1rem;
+  color: #ddd;
+  line-height: 1.55;
+  margin-bottom: 2rem;
+}

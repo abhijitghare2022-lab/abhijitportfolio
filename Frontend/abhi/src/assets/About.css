@@ -1,0 +1,102 @@
+/* About.css */
+.about-section h2 {
+  color: #a374ff; /* Example: soft purple */
+  margin-top: 2.4rem;
+  margin-bottom: 1.2rem;
+}
+
+.about-section {
+  padding: 3rem 2rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #ddd;
+  background-color: #111;  /* Dark background */
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+}
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.about-photo img {
+  width: 280px;
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+  object-fit: cover;
+}
+
+.about-content {
+  flex: 1 1 480px;
+  min-width: 300px;
+  color: #ddd;
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 1.2rem;
+  color: #7a5afb; /* Accent purple */
+}
+
+h2 {
+  margin-top: 2.4rem;
+  margin-bottom: 1.2rem;
+  color: #e1dfe8; /* Light gray */
+}
+
+.skills-list,
+.experience-list,
+.education-list {
+  list-style-type: disc;
+  margin-left: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #ccc;
+}
+
+.skills-list li,
+.experience-list li,
+.education-list li {
+  margin-bottom: 1rem;
+}
+
+.btn-contact {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.85rem 2rem;
+  background-color: #6a4cff;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 700;
+  box-shadow: 0 5px 18px rgba(106, 76, 255, 0.5);
+  transition: background-color 0.3s ease;
+  text-align: center;
+}
+
+.btn-contact:hover {
+  background-color: #937bff;
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .about-photo img {
+    width: 220px;
+  }
+
+  .about-content {
+    min-width: 100%;
+  }
+}
